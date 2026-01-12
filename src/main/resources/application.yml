@@ -1,0 +1,8 @@
+server:
+    port: 10000
+spring:
+    application:
+        name:
+            github-restful-api
+github:
+    token: DK5lHElAA9w+nvN5KlJQZeaQ2JUGpXrWzrhnOxd6/piYf1kRgL+kQdzwyxBOhkLkisqe9rczeVqwQbj2bOcUv8puXZlAifyTcjh6FYN1Z7a+1e12tZ6wZYQstkO+7Gg8
